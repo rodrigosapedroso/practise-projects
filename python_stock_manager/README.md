@@ -1,4 +1,4 @@
-# Stock Automator Project
+# Stock Manager Project
 
 The goal is to develop a program that returns an automatic weekly restock order for a clothing store. 
 
